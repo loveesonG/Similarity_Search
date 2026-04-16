@@ -106,7 +106,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--integrated-input",
-        default="Input/integrated_core_scored_20260324_160340.tsv",
+        default="Database/integrated_core_scored_20260324_160340.tsv",
         help="Input integrated TSV path.",
     )
     parser.add_argument(
@@ -268,6 +268,7 @@ def infer_delimiter(path: Path) -> str:
 
 
 def iter_dict_rows(path: Path, delimiter: str, encoding: str) -> Iterator[dict[str, str]]:
+    csv.field_size_limit(10_000_000)  # 10MB, handles large SMILES fields
     with path.open("r", encoding=encoding, errors="replace", newline="") as handle:
         reader = csv.DictReader(handle, delimiter=delimiter)
         if reader.fieldnames is None:
