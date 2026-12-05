@@ -1,0 +1,5 @@
+target_uniprot_id	molecular_smiles	compound_name	inchikey	query_id
+P04035	CC	ethane	ETHANE_IK	P04035_query_000001
+P04035	c1ccccc1	benzene	BENZENE_IK	P04035_query_000002
+Q96RI1	CC1=CC=CC=C1	toluene	TOLUENE_IK	Q96RI1_query_000001
+Q96RI1	CN1C=NC2=C1C(=O)N(C(=O)N2C)C	caffeine	CAFFEINE_IK	Q96RI1_query_000002

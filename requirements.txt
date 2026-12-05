@@ -2,3 +2,4 @@ pandas==2.2.3
 rdkit
 tqdm>=4.66.0
 chardet>=5.2.0
+pyyaml>=6.0
